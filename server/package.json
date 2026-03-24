@@ -1,0 +1,20 @@
+{
+  "name": "open-ai-counseling-server",
+  "version": "1.0.0",
+  "description": "Express API for open-source AI counseling",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.0",
+    "morgan": "^1.10.1"
+  }
+}
